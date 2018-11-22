@@ -1,1 +1,1 @@
-Welcome to the AndroidKernelStudy wiki!
+* https://www.exploit-db.com/docs/english/45549-cve-2017-11176-a-step-by-step-linux-kernel-exploitation-(part-14).pdf
